@@ -1,0 +1,21 @@
+
+{
+  "manifest_version": 3,
+  "name": "Brushed Nickel",
+  "description": "Custom hotkeys for browser tasks",
+  "version": "1.0",
+  "permissions": ["tabs", "offscreen", "clipboardWrite"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "commands": {
+    "copy-url": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+E"
+      },
+      "description": "Copy the current tab URL to the clipboard"
+    }
+  }
+}
+
+
